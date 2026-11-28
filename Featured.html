@@ -37,7 +37,7 @@
             <img src="Website/AboutMePortrait.png" alt="Kianna Willmore" class="about-me-portrait">
             <div class="about-me-text">
                 <h2 class="about-me-heading">About Me</h2>
-                <p>I am an Algonquin College IMD graduate with honours, and a current Carleton University Film Studies student. For years, I've been honing in my multimedia skills as I build my career within the creative industry. Though I specialize in film and video production, I'm also experienced in web/graphic design, photography, drawing, and other visual art mediums (I also know a bit of coding as you can see!) Passion is my biggest strength, as I'm very dedicated to perfecting my craft. Feel free to reach for collaboration, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
+                <p>I am an Algonquin College IMD graduate with honours, and a current Carleton University Film Studies student. For years, I've been honing in my multimedia skills as I build my career within the creative industry. Though I specialize in film and video production, I'm also experienced in web/graphic design, photography, drawing, and other visual art mediums (plus some coding as you can see!) Passion is my biggest strength, as I'm very dedicated to perfecting my craft. Feel free to reach for collaboration, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
             </div>
         </div>
 
@@ -273,12 +273,12 @@
         /* set as a grid so the desc and vid frame have equal amount of space */
         display: grid;
         grid-template-columns: 1fr 1fr;
-        column-gap: 5%;
+        column-gap: 8%;
         /* will center the vid + desc in middle of pg */
         justify-content: center;
         /* making the space this section takes up smaller, horizontal-wise */
         padding: 0 10%;
-        margin: 0 7%;
+        margin: 0 3vw;
         /* gives space between next section */
         margin-bottom: 7%;
     }
@@ -286,8 +286,8 @@
         border: 8px solid white;
         filter: drop-shadow(0 0 0.75rem rgb(93, 48, 19));
         /* fixed size */
-        width: 560px;
-        height: 315px;
+        width: 100%;
+        height: 100%;
     }
     .vid-desc {
         display: flex;
@@ -438,13 +438,14 @@
         .about-me-heading {
             text-align: center;
             margin-top: 5%;
-            font-size: 11vw;
+            font-size: 12vw;
         }
         .about-me-text p {
-            font-size: 4.4vw;
+            font-size: 3.2vw;
             margin-top: 3%;
             line-height: 1.8;
             margin-bottom: 10%;
+            padding: 0 5%;
         }
 
         /* Featured vid */
@@ -453,22 +454,22 @@
             flex-direction: column;
             align-items: center;
             text-align: center;
-            margin: 0 5%;
+            padding: 0 5%;
             margin-bottom: 10%;
         }
         .video {
             border: 3px solid white;
-            width: 230px;
-            height: 157px;
+            width: 100%;
+            height: 100%;
         }
         .vid-desc {
             margin-top: 10%;        
         }
         .vid h3 {
-            font-size: 6vw;
+            font-size: 7vw;
         }
         .vid h4 {
-            font-size: 4vw;
+            font-size: 4.4vw;
         }
 
         /* Photo Carousel */
