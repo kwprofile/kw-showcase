@@ -37,7 +37,7 @@
             <img src="Website/AboutMePortrait.png" alt="Kianna Willmore" class="about-me-portrait">
             <div class="about-me-text">
                 <h2 class="about-me-heading">About Me</h2>
-                <p>I am an Algonquin College IMD graduate with honours, and a current Carleton University Film Studies student. For years, I've been honing in my multimedia skills as I build my career within the creative industry. Though I specialize in film and video production, I'm also experienced in web/graphic design, photography, drawing, and other visual art mediums. Passion is my biggest strength, as I'm very dedicated to perfecting my craft. Feel free to reach for collaboration, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
+                <p>I am an Algonquin College IMD graduate with honours, and a current Carleton University Film Studies student. For years, I've been honing in my multimedia skills as I build my career within the creative industry. Though I specialize in film and video production, I'm also experienced in web/graphic design, photography, drawing, and other visual art mediums (I also know a bit of coding as you can see!) Passion is my biggest strength, as I'm very dedicated to perfecting my craft. Feel free to reach for collaboration, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
             </div>
         </div>
 
@@ -105,11 +105,11 @@
                 </ul>
             </div>
 
-            <!-- RECENT EXPERIENCE -->
-            <h2>~ Recent Experience ~</h2>
+            <!-- RECENT WORK -->
+            <h2>~ Recent Work ~</h2>
             <ul class="work">
                 <li>Carleton University Film Society's Social Media Marketing Officer (April 2026-present): Responsible for managing, designing, and posting original promotional material for Carleton Film Society's social media page. Utilized Photoshop and Canva to create digital content and flyers in order to boost club engagement.</li>
-                <li>Film Festivals Participant (October-November 2026): Partook in Ottawa's 48hr and Digi60 film competitions as a member of TILT Productions. Designed our team's logo, film posters, and served as an editor, set photographer and B-cam. Worked collaboratively under short time restraints, and learned the structure of film festival competitions.</li>
+                <li>Film Festivals Participant (October-November 2026): Partook in Ottawa's 48hr and Digi60 film competitions as a member of TILT Productions. Designed our team's logo, film posters, and worked as an editor, set photographer and B-cam. Worked effectively under time restraints, and learned the structure of film festival competitions.</li>
                 <li>BUDDY Film Crewmember (January-April 2026): Editor, colourist, actor, and creative consultant. Assisted during pre-production and production phases, worked closely with our team to bring the film to life. Gained experience within a collaborative work environment.</li>
             </ul>
 
@@ -240,13 +240,13 @@
         text-align: left;
         /* margin bottom 0 gets rid of extra spacing between desc and heading */
         margin-bottom: 0;
-        margin-top: 4%;
+        margin-top: 2%;
     }
     .about-me-text p {
         margin-top: 2%;
-        font-size: 1.5vw;
-        line-height: 1.6;
-        font-weight: 500;
+        font-size: 1.4vw;
+        line-height: 1.8;
+        font-weight: 550;
     }
     /* styles the portrait polaroid */
     .about-me-portrait {
@@ -300,7 +300,7 @@
         margin-bottom: 4%;
     }
     .vid h4 {
-        font-size: 1.5vw;
+        font-size: 1.4vw;
         margin: 0;
         margin-bottom: 4%;
     }
@@ -338,10 +338,10 @@
         font-size: 2.7vw;
         /* gives space between next section */
         margin-bottom: 5%;
-        margin-top: 1.5%;
         font-weight: 400;
         font-family: "oregano", serif;
         letter-spacing: 3px;
+        padding: 0 5%;
     }
 
     /* Experience (was changed from a table to a list that's why it's called .table lmao) */
@@ -414,7 +414,7 @@
     /* at 1250px screen size and under, these changes will be applied (for mobile) */
     @media screen and (max-width: 700px) {
         h2 {
-            font-size: 8vw;
+            font-size: 9vw;
             /* setting the font for all h2's */
             font-family: "Fredericka the Great", serif;
             font-weight: 400;
@@ -457,9 +457,9 @@
             margin-bottom: 10%;
         }
         .video {
-            width: 140px;
-            height: 50px;
             border: 3px solid white;
+            width: 230px;
+            height: 57px;
         }
         .vid-desc {
             margin-top: 10%;        
@@ -484,7 +484,30 @@
         }
 
         /* Experience */
+        .table ul {
+            display: grid;
+            grid-template-columns: repeat(1, 80vw);
+            list-style: none;
+            padding: 0;
+            /* removes spacing to left */
+            margin: -20px 0px 60px 0px;
+        }
+        .table li {
+            font-size: 5.3vw;
+            text-align: center;
+        }
 
+        /* Recent Work */
+        .work {
+            font-size: 4vw;
+            padding: 0;
+            margin: 0 12%;
+        }
+        .work li {
+            margin-bottom: 8vw;
+            list-style: none;
+            text-align: center;  
+        }
     }
  </style>
 
