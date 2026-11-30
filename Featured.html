@@ -38,7 +38,7 @@
             <img src="Website/AboutMePortrait.png" alt="Kianna Willmore" class="about-me-portrait" oncontextmenu="return false" draggable="false">
             <div class="about-me-text">
                 <h2 class="about-me-heading">About Me</h2>
-                <p>I am an Algonquin College IMD graduate with honours, and a current Carleton University Film Studies student. For years, I've been honing my multimedia skills as I build my career within the creative industry. Though I specialize in film and video production, I'm also experienced in web/graphic design, photography, drawing, and other visual art mediums (plus some coding as you can see!) I'm highly passionate about what I do, and very dedicated to perfecting my craft. Feel free to reach out for a collab, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
+                <p>I'm an Algonquin College IMD (honours) graduate, and a current Carleton University Film Studies student. For years, I've been honing my multimedia skills as I build my career within the creative industry. Though I mainly specialize in film and video production, I'm also experienced in web/graphic design, photography, and other visual art mediums (plus some coding!) I'm highly passionate about what I do, and am very dedicated to perfecting my craft. Feel free to <a href="Contact.html" class="reach-out">reach out for a collab</a>, or even just to say hi! I'm always excited to meet fellow creatives. :)</p>
             </div>
         </div>
 
@@ -123,7 +123,7 @@
             <h2>~ Recent Work ~</h2>
             <ul class="work">
                 <li>Carleton University Film Society's Social Media Marketing Officer (April 2026-present): Elected representative responsible for managing, designing, and posting original promotional material for the club's social media page. Utilized Photoshop and Canva to create digital content and flyers to boost club engagement.</li>
-                <li>Film Festivals Participant (October-November 2026): Partook in Ottawa's 48hr and Digi60 film competitions as a member of TILT Productions. Designed our team's logo, film posters, and worked as an editor, set photographer and B-cam. Collaborated effectively under time restraints, and learned the structure of film festival competitions.</li>
+                <li>1st Place Winner in Ottawa's 48hr Film Festival, and Digi60 Participant (October-November 2026): Partook in Ottawa's local film festivals as a member of TILT Productions. Designed our team's logo, film posters, and worked as an editor, set photographer and B-cam. Collaborated effectively under a fast-paced work environment. Our award winning film "Oisin's Lament" will be screened internationally at Filmapalooza in Curacao.</li>
                 <li>BUDDY Film Crewmember (January-April 2026): Editor, colourist, actor, and creative consultant. Assisted during pre-production and production phases, worked closely with our team to bring the film to life. Gained experience within a collaborative work environment.</li>
             </ul>
 
@@ -248,7 +248,7 @@
         padding: 0 10%;
     }
     .about-me-text {
-        margin-left: 6%;
+        margin-left: 7%;
     }
     .about-me-heading {
         font-size: 5vw;
@@ -263,6 +263,17 @@
         line-height: 1.8;
         font-weight: 550;
     }
+    /* styling the link in */
+    .reach-out {
+        text-decoration: none;
+        font-weight: bold;
+        color: rgb(200, 205, 255);
+
+    }
+    .reach-out:hover {
+        color: rgb(78, 29, 5);
+    }
+
     /* styles the portrait polaroid */
     .about-me-portrait {
         /* max width set to % so that when browser size changes it doesn't shrink */
@@ -272,7 +283,7 @@
         object-fit: cover;
         /* adds a shadow */
         filter: drop-shadow(0 0 0.75rem rgb(93, 48, 19));
-        /* might help with the sizing issue at bigger screen sizes */
+        /* THIS WILL HELP with the cropping and sizing issue at bigger screen sizes */
         display: block;
     }
     body {
