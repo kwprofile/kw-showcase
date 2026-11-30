@@ -269,11 +269,13 @@
         width: 50%;
         /* max width set to % so that when browser size changes it doesn't shrink */
         width: 37%;
-        height: 100%;
+        height: auto;
         /* will prevent it from being squished when browser width shrinks */
         object-fit: cover;
         /* adds a shadow */
         filter: drop-shadow(0 0 0.75rem rgb(93, 48, 19));
+        /* might help with the sizing issue at bigger screen sizes? */
+        display: block;
     }
     body {
         /* Sets the bg image */
