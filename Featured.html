@@ -84,6 +84,19 @@
                     <img src="Website/test_photo_1.jpg" alt="Photo 9" class="photo" oncontextmenu="return false" draggable="false">
                     <img src="Website/test_photo_2.jpg" alt="Photo 10" class="photo" oncontextmenu="return false" draggable="false">
                 </div>
+                <!-- third row for shrunken browser safe measure -->
+                <div aria-hidden class="photos-container">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 1" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 2" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 3" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 4" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 5" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 6" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 7" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 8" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_1.jpg" alt="Photo 9" class="photo" oncontextmenu="return false" draggable="false">
+                    <img src="Website/test_photo_2.jpg" alt="Photo 10" class="photo" oncontextmenu="return false" draggable="false">
+                </div>
             </div>
             <h3 class="insta-handle">Also check out my Instagram for more, @kw.onfilm!</h3>
 
@@ -202,7 +215,8 @@
 <!-- PAGE CONTENT STYLING -->
 <style>
     /* aligns all body contents */
-    .content-container {
+    @media screen and (min-width: 701px) {
+         .content-container {
         margin: 0;
         margin-top: 5%;
         color: white;
@@ -407,7 +421,9 @@
     }
     .explore-btns button:hover {
         color: rgb(78, 29, 5);
+   
     }
+}
 </style>
 
 
