@@ -68,6 +68,7 @@
 
                 <!-- PHOTO SCROLL -->
                 <h3>~ Sample Photos ~</h3>
+                <h4 class="insta-handle">See my Instagram for updates on my latest projects, @kw.onfilm!</h4>
                 <div class="carousel">
                     <div class="photos-container">
                         <img src="Website/HomeThumbs/woodduck.jpg" alt="Photo 1" class="photo" oncontextmenu="return false" draggable="false">
@@ -81,21 +82,8 @@
                         <img src="Website/HomeThumbs/cat.jpg" alt="Photo 9" class="photo" oncontextmenu="return false" draggable="false">
                         <img src="Website/HomeThumbs/duck.jpg" alt="Photo 10" class="photo" oncontextmenu="return false" draggable="false">
                     </div>
-                    <!-- second copy to allow for connection of loop -->
-                    <div aria-hidden class="photos-container">
-                        <img src="Website/HomeThumbs/woodduck.jpg" alt="Photo 1" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/mei portrait 1.jpg" alt="Photo 2" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/chicken.jpg" alt="Photo 3" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/abandoned.jpg" alt="Photo 4" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/person1.jpg" alt="Photo 5" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/butterfly.jpg" alt="Photo 6" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/sparkler.jpg" alt="Photo 7" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/doggie.jpg" alt="Photo 8" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/cat.jpg" alt="Photo 9" class="photo" oncontextmenu="return false" draggable="false">
-                        <img src="Website/HomeThumbs/duck.jpg" alt="Photo 10" class="photo" oncontextmenu="return false" draggable="false">
-                    </div>
-                    <!-- third row for shrunken browser safe measure -->
-                    <div aria-hidden class="photos-container">
+                    <!-- repeating the images for seamless scrolling -->
+                    <div aria-hidden="true" class="photos-container">
                         <img src="Website/HomeThumbs/woodduck.jpg" alt="Photo 1" class="photo" oncontextmenu="return false" draggable="false">
                         <img src="Website/HomeThumbs/mei portrait 1.jpg" alt="Photo 2" class="photo" oncontextmenu="return false" draggable="false">
                         <img src="Website/HomeThumbs/chicken.jpg" alt="Photo 3" class="photo" oncontextmenu="return false" draggable="false">
@@ -108,7 +96,6 @@
                         <img src="Website/HomeThumbs/duck.jpg" alt="Photo 10" class="photo" oncontextmenu="return false" draggable="false">
                     </div>
                 </div>
-                <h4 class="insta-handle">See my Instagram for more, @kw.onfilm!</h4>
 
                 <!-- SKILLSETS -->
                 <h3>~ Experienced With ~</h3>
@@ -341,6 +328,46 @@
         border: 5px solid grey; /* adds a border around the video and desc */
         /* aspect ratio tag is in the iframe itself, width will scale up the size of the vid container */
         width: 30vw;
+    }
+
+    /* --- PHOTO CAROUSEL --- */
+    .carousel {
+        /* direction of scroll */
+        overflow-x: hidden;
+        /* aligns next to each other */
+        display: flex;
+    }
+    /* aligns the photos in order */
+    .photos-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        /* animation placed inside container */
+        animation: scroll 40s linear infinite;
+    }
+    /* fixed size for the photos */
+    .photo {
+        /* flex-grow: 0 0 5em; */
+        width: 300px;
+        height: 300px;
+        border: 4px solid white;
+    }
+    /* gets rid of scrollbar */
+    .carousel::-webkit-scrollbar {
+        display: none;
+    }
+    /* the scrolling animation itself */
+    @keyframes scroll {
+        from {translate: 0;}
+        to {translate: -100%;}
+    }
+
+    /* INSTAGRAM HANDLE */
+    .insta-handle {
+        text-align: center;
+        font-size: 2vw;
+        /* margin: 0; */
+        font-size: 2.5vw;
     }
 
 </style>
