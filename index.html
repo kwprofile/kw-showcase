@@ -37,7 +37,7 @@
         /* setting image bg */
         background-image: url(Website/WarmPaper.jpg);
         background-size: cover;
-        animation: switchImages 0.8s infinite alternate; /* adds a simple animation to switch between the two background images */
+        animation: switchImages 1s infinite alternate; /* adds a simple animation to switch between the two background images */
         animation-timing-function: ease-in-out; /* makes the animation smoother */
         /* Will remove small extra padding around overlay gradient so that it fits to screen size */
         margin: 0;
@@ -69,17 +69,16 @@
         /* border-radius: 8px; rounds the button corners */
         cursor: pointer;
         color: white;
-        padding: 2% 8%; /* percentage-based padding allows for automatic resizing according to screen size */
-        font-size: 4vh; /* scales up button text */
+        /* percentage-based padding allows for automatic resizing according to screen size */
+        font-size: 6vh; /* scales up button text */
         /* setting the font */
         font-family: "Fredericka the Great", serif;
         font-weight: 400;
         font-style: normal;
     }
-
     /* change of colour in button when hovering over */
     .enter:hover {
-        color: rgb(78, 29, 5); /* adds a subtle hover effect */
+        color: rgb(97, 50, 12); /* adds a subtle hover effect */
     }
 
     h1 {
@@ -91,13 +90,13 @@
         color: white;
         text-align: center; /* ensures text is aligned as paragraph-centered */
         font-size: 5.5vw; /* scales text size according to screen width */
+        margin-top: 0; /* removes default margin */
     }
 
     /* at screen size 700px and under, text size will change */
     @media screen and (max-width: 700px) {
         h1 {
             font-size: 10.5vw;
-            margin-top: -50px;
         }
     }
 </style>
