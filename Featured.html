@@ -313,7 +313,7 @@
         /* max content will remove massive space issue between elements */
         grid-template-columns: repeat(2, max-content);
         /* creates a gap between vid and desc containers */
-        gap: 3%;
+        gap: 5%;
         /* aligns elements to center */
         justify-content: center;
     }
@@ -321,7 +321,7 @@
     .vid-desc {
         display: flex;
         flex-direction: column;
-        gap: 5%;
+        gap: 8%;
         justify-content: center;
     }
     /* modifies default padding for text elements */
@@ -338,7 +338,8 @@
     }
     .video {
         border: 2px solid grey; /* adds a border around the video and desc */
-        width: 100%; /* makes the video fit the container */
+        width: 30vw; /* makes the video fit the container */
+        height: auto; /* maintains the aspect ratio of the video */
     }
 
 </style>
