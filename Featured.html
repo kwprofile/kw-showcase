@@ -55,7 +55,7 @@
                     <h3>~ Featured Video ~</h3>
                     <!-- Featured Video -->
                     <div class="vid">
-                        <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0"></iframe>
+                        <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0" style="aspect-ratio: 16 / 9"></iframe>
                         <div class="vid-desc">
                             <h4>BUDDY (2026)</h4>
                             <h5>Directed by Tristan Deschamps</h5>
@@ -338,8 +338,8 @@
     }
     .video {
         border: 2px solid grey; /* adds a border around the video and desc */
-        width: 30vw; /* makes the video fit the container */
-        height: auto; /* maintains the aspect ratio of the video */
+        /* aspect ratio tag is in the iframe itself, width will scale up the size of the vid container */
+        width: 30vw;
     }
 
 </style>
