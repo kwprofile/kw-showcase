@@ -152,6 +152,33 @@
                             <p class="thumb-desc">text underneath</p>
                         </div>
                     </div>
+
+                    <div class="thumb-container">
+                        <img src="Website/test_photo_1.jpg" alt="Thumbnail 4" class="recent-thumbnail-img">
+                        <div class="recents-desc">
+                            <p class="thumb-title">Title</p>
+                            <p class="thumb-dates">2027</p>
+                            <p class="thumb-desc">text underneath</p>
+                        </div>
+                    </div>
+
+                    <div class="thumb-container">
+                        <img src="Website/test_photo_1.jpg" alt="Thumbnail 5" class="recent-thumbnail-img">
+                        <div class="recents-desc">
+                            <p class="thumb-title">Title</p>
+                            <p class="thumb-dates">2027</p>
+                            <p class="thumb-desc">text underneath</p>
+                        </div>
+                    </div>
+
+                    <div class="thumb-container">
+                        <img src="Website/test_photo_1.jpg" alt="Thumbnail 6" class="recent-thumbnail-img">
+                        <div class="recents-desc">
+                            <p class="thumb-title">Title</p>
+                            <p class="thumb-dates">2027</p>
+                            <p class="thumb-desc">text underneath</p>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- PAGES NAVIGATION -->
@@ -305,8 +332,8 @@
     }
     /* general text container */
     .about-me-text {
-        margin-left: 5%;
-        margin-top: 2%;
+        margin-left: 6%;
+        margin-top: 2.2%;
         /* display: flex;
         flex-direction: column;
         justify-content: center; */
@@ -444,12 +471,13 @@
         line-height: 1.5;
     } */
     .recents-container {
-        /* aligns items in a row, and centers in pg */
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
+        /*  */
+        display: grid;
+        /* max content will prevent black overlay from overflowing. 3 items per column, at max content size */
+        grid-template-columns: repeat(3, max-content);
+        justify-content: center;        
         /* creates gap between thumbnail containers */
-        gap: 6vw;
+        gap: 4vw;
     }
     .thumb-container {
         position: relative;
@@ -503,7 +531,7 @@
         cursor: pointer;
     }
     .thumb-title {
-        font-size: 3vw;
+        font-size: 2.7vw;
     }
     .thumb-dates {
         font-size: 1.7vw;
@@ -593,7 +621,7 @@
 
         /* --- FEATURED VIDEO --- */
         .featured-video {
-            margin: 0 5%;
+            margin: 0 4%;
         }
         .vid {
             /* switching to display flex instead of grid to make column arangement simpler */
@@ -613,12 +641,12 @@
             font-size: 7.5vw;
         }
         .vid-desc h5 {
-            font-size: 4vw;
+            font-size: 3.5vw;
         }
 
         /* --- INSTA HANDLE --- */
         .insta-handle {
-            font-size: 5vw;
+            font-size: 4.4vw;
         }
 
         /* --- SCROLLING GALLERY --- */
@@ -626,6 +654,55 @@
             width: 50vw;
             height: 50vw;
             border: 4px transparent solid;
+        }
+
+        /* --- EXPERIENCED WITH --- */
+        .skillsets {
+            margin: 0 3%;
+            padding: 0;
+            padding-left: 4%;
+            display: flex;
+            justify-content: center;
+        }
+        .table ul {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2vw 7vw;
+            list-style-type: circle;
+            text-align: left;
+        }
+        .table li {
+            font-size: 4vw;
+        }
+
+        /* --- NOTEABLE WORK --- */
+        .recents-container {
+            grid-template-columns: repeat(2, max-content);
+        }
+        .recent-thumbnail-img {
+            width: 40vw;
+            height: 40vw;
+        }
+        .recents-desc {
+            border-radius: 15px;
+            height: 40vw;
+        }
+        .thumb-title {
+            font-size: 5.5vw;
+        }
+        .thumb-dates {
+            font-size: 4vw;
+        }
+        .thumb-desc {
+            /* hiding the desc overlay bc otherwise would be too small to read */
+            display: none;
+        }
+
+        /* --- EXPLORE PORTFOLIO --- */
+        .explore-btns {
+            width: 80%;
+        }
+        .explore-btns button {
+            font-size: 6vw;
         }
     }
 </style>
