@@ -43,7 +43,7 @@
                     <h2 class="about-me-heading">Kianna Willmore</h2>
                     <h2 class="about-me-subheading">Multimedia Content Creator</h2>
                     <p>
-                        As a freelance creative with <b>5+ years of experience in digital media production</b>, I aim to deliver high quality, professionaly crafted visual content through technologically driven mediums. Though I specialize in <b>film and video production</b>, I'm also experienced in <b>photography, web/graphic design, and various other art forms</b> (plus some coding as you can see!) As of 2027, I am a third year Carleton University Film Studies student, and former Algonquin College Interactive Media Design graduate (2024). <a href="Contact.html" class="reach-out">Feel free to reach out</a> for any questions or inquiries! I'm always excited to meet fellow creatives :)
+                        As a freelance creative with <b>5+ years of experience in digital media production</b>, I aim to deliver high quality, professionaly crafted visual content through technologically driven mediums. Though I specialize in <b>film and video production</b>, I'm also experienced in <b>photography, web/graphic design, and various other art forms</b> (plus some coding!) As of 2027, I am a third year Carleton University Film Studies student, and former Algonquin College Interactive Media Design graduate (2024, Dean's Honour List). <a href="Contact.html" class="reach-out">Feel free to reach out</a> for any questions or inquiries! I'm always excited to meet fellow creatives :)
                     <p>
                 </div>
             </div>
@@ -209,8 +209,8 @@
     .menu button {
         cursor: pointer;
         color: white;
-        /* using vw so mobile styling remains flexible size */
-        font-size: 2vw;
+        /* using percentage so mobile styling remains flexible size */
+        font-size: 200%;
         padding: 10px 0;
         /* styling inside the buttons */
         background-color: transparent;
@@ -237,7 +237,7 @@
         cursor: pointer;
         color: white;
         /* matches the size of the summary btn to the dropdown buttons */
-        font-size: 2vw;
+        font-size: 200%;
         font-family: Arial, Helvetica, sans-serif;
         /* adding space */
         padding: 15px 0;
@@ -275,6 +275,8 @@
         /* subtitles will always be center aligned */
         text-align: center;
         font-size: 3.7vw;
+        /* font-family: "Fredericka the Great", serif;
+        font-weight: 400; */
     }
 
     /* --- ABOUT ME --- */
@@ -521,9 +523,9 @@
         /* auto will center the buttons to the pg */
         margin: 0 auto;
         /* creates gap between buttons */
-        gap: 5vh;
+        gap: 5vw;
         /* adds some space to the bottom of the list */
-        padding-bottom: 10vh;
+        padding-bottom: 10vw;
     }
     /* styling the buttons themselves */
     .explore-btns button {
@@ -548,6 +550,43 @@
     @media screen and (max-width: 700px) {
         body {
             background-color: grey
+        }
+
+        /* the navigation menu needs resizing from now on */
+        .menu button {
+            font-size: 130%;
+        }
+        .menu summary {
+            font-size: 130%;
+        }
+
+        /* general pg content */
+        h3 {
+            font-size: 5.5vw;
+        }
+
+        /* --- ABOUT ME --- */
+        .about-me {
+            /* flex was already implemented above */
+            flex-direction: column;
+            margin: 0 10%;
+            padding-top: 8%;
+            /* will align the pic center */
+            align-items: center;
+            /* will align text center */
+            text-align: center;
+        }
+        .about-me-portrait {
+            max-width: 80%;
+        }
+        .about-me-heading {
+            font-size: 9.5vw;
+        }
+        .about-me-subheading {
+            font-size: 6vw;
+        }
+        .about-me-text p {
+            font-size: 3.5vw;
         }
     }
 </style>
