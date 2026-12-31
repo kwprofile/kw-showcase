@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kianna Willmore's Portfolio - Videography</title>
+
+    <!-- Custom Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap" rel="stylesheet">
+</head>
+
+<body class="content">
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <!-- This creates the dropdown menu using an unordered list, triggered by the <summary> element -->
+        <details class="menu">
+            <summary>﹒⋆ ✦ PORTFOLIO MENU ✦ ⋆﹒</summary>
+            <ul class="submenu">
+                <li class="droptop"><button onclick="window.location.href='Featured.html'">Featured</button></li>
+                <li><button onclick="window.location.href='Videography.html'">Videography</button></li>
+                <li><button onclick="window.location.href='Photography.html'">Photography</button></li>
+                <li><button onclick="window.location.href='GraphicDesign.html'">Graphic Design</button></li>
+                <!-- li><button onclick="window.location.href='Commissions.html'">Commissions</button></li> -->
+                <li><button onclick="window.location.href='Contact.html'">Contact Me</button></li>
+            </ul>
+        </details>
+    </div>
+
+    <!-- PAGE CONTENTS -->
+    <div class="content-container">
+        <!----- HEADER ----->
+        <div class="pageheader">
+            <h1>Videography</h1>
+            <p class="blurb1">Film and video projects I've worked on, both professionally and as a hobby.</p>
+
+            <h2>Jump to Section</h2>
+            <ul class="jumplist">
+                <li><a href="#ShortFilms">Short Films</a></li>
+                <li><a href="#Commercial">Commercial</a></li>
+                <li><a href="#Motion">Motion Graphics</a></li>
+                <li><a href="#Misc">Miscellaneous</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- LINE DIVIDER-->
+    <!-- <hr style="height: 2px; width: 12%; border: none; background-color: rgb(0, 0, 0);"> -->
+    
+    <!----- SHORT FILMS SECTION ----->
+    <div class="shortfilms">
+        <!-- id is used for the jump link -->
+        <h3 id="ShortFilms">- ⋆ Short Films ⋆ -</h3>
+
+        <div class="vidscontainer">
+            <div class="vid" id="name">
+                <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0" style="aspect-ratio: 16 / 9"></iframe>
+                <div class="vid-desc">
+                    <h4>Film Title</h4>
+                    <h5>Directed by Name</h5>
+                    <h5>Roles: role role role role role</h5>
+                    <h5>Production duration: Date Year - Date Year</h5>
+                    <h5>Something else</h5>
+                </div>
+            </div>
+            <div class="desc-container">
+                <!-- wrapper is needed to center the button to the page when styling -->
+                <div class="expandbtn-wrapper">
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                </div>
+                <p class="about-vid">bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla</p>
+            </div>
+
+            <div class="vid" id="name">
+                <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0" style="aspect-ratio: 16 / 9"></iframe>
+                <div class="vid-desc">
+                    <h4>Film Title</h4>
+                    <h5>Directed by Name</h5>
+                    <h5>Roles: role role role role role</h5>
+                    <h5>Production duration: Date Year - Date Year</h5>
+                    <h5>Something else</h5>
+                </div>
+            </div>
+            <div class="desc-container">
+                <!-- wrapper is needed to center the button to the page when styling -->
+                <div class="expandbtn-wrapper">
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                </div>
+                <p class="about-vid">bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!----- COMMERCIAL VIDS SECTION ----->
+    <div class="Commercial">
+        <h3 id="Commercial">- ⋆ Commercial Videos ⋆ -</h3>
+        </div>
+    </div>
+
+
+    <!----- MOTION GRAPHICS SECTION ----->
+    <div class="Motion">
+        <h3 id="Motion">- ⋆ Motion Graphics ⋆ -</h3>
+    </div>
+
+
+    <!----- MISC SECTION ----->
+    <div class="Misc">
+        <h3 id="Misc">- ⋆ Miscellaneous ⋆ -</h3>
+    </div>
+</body>
+
+
+
+<!-- NAVBAR STYLING -->
+<style>
+    .content {
+        /* fixes the navbar issue with spacing around its background */
+        margin: auto;
+    }
+    /* Removes the scrollbar while keeping the scroll option */
+    .content::-webkit-scrollbar {
+        display: none;
+    }
+
+/* --- NAVIGATION BAR STYLING --- */
+    .menu {
+        text-align: center;
+        background-color: black;
+        /* THE LINES OF CODE BELOW WILL HELP LAYER NAVBAR OVER CONTENT */
+        position: relative;
+        z-index: 0; /* 0 = front layer */
+    }
+
+    /* fixes the spacing between the summary btn and the first dropdown item */
+    .droptop {
+        margin-top: -25px;
+    }
+
+    /* gets rid of the list dots in navbar */
+    .menu, .submenu {
+        /* removes the list dots */
+        list-style-type: none;
+        /* FIXES THE GAPPING ISSUE BETWEEN PAGE CONTENT AND MENU */
+        margin-bottom: 0;
+        /* FIXES EXTRA PADDING TO LEFT ISSUE DUE TO REMOVING LIST BULLETS */
+        padding-left: 0;
+    }
+
+    /* affects the styling of buttons in the menu only */
+    .menu button {
+        cursor: pointer;
+        color: white;
+        /* using percentage so mobile styling remains flexible size */
+        font-size: 200%;
+        padding: 10px 0;
+        /* styling inside the buttons */
+        background-color: transparent;
+        border: none;
+        /* setting the font */
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    /* targets the portfolio menu button itself (on hover changes colour) */
+    .menu summary:hover {
+        color: rgb(232, 175, 147); /* adds a subtle hover effect */
+    }
+    /* targets the buttons in the drop down list (on hover changes colour) */
+    .menu button:hover {
+        color: rgb(232, 175, 147); /* adds a subtle hover effect */
+    }
+
+    /* styles the "PORTFOLIO MENU" button (summary) */
+    .menu summary {
+        background-color: transparent;
+        list-style: none;
+        border: none;
+        cursor: pointer;
+        color: white;
+        /* matches the size of the summary btn to the dropdown buttons */
+        font-size: 200%;
+        font-family: Arial, Helvetica, sans-serif;
+        /* adding space */
+        padding: 15px 0;
+        /* setting the font */
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    /* adds some extra padding to the bottom of the menu list so that the black is not cut off too short */
+    .menu li:last-child {
+        padding-bottom: 15px; /* adds space to the bottom of the last button in the dropdown */
+    }
+</style>
+
+
+<!-- PAGE CONTENT STYLING -->
+<style>
+    /* header styling */
+    .content {
+        margin: 0;
+        padding: 0;
+        /* Sets the bg image */
+        /* background-image: url(Website/FeaturedBG_v2.png); */
+        /* background-image: url(Website/FeaturedBGUpscaled.jpg); */
+        /* background-size: cover; */
+        /* color: white; */
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1 {
+        text-align: center;
+        font-size: 5vw;
+    }
+    .blurb1 {
+        font-size: 1.5vw;
+        text-align: center;
+    }
+    h2 {
+        text-align: center;
+        font-size: 3vw;
+    }
+    .jumplist {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 5%;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    h3 {
+        text-align: center;
+        font-size: 3.7vw;
+    }
+
+    /* general vid styling */
+    .vid {
+        /* set as a grid so the desc and vid frame have equal amount of space */
+        display: grid;
+        /* max content will remove massive space issue between elements */
+        grid-template-columns: repeat(2, max-content);
+        /* creates a gap between vid and desc containers */
+        gap: 5%;
+        /* aligns elements to center of pg */
+        justify-content: center;
+    }
+    /* adds some gapping between elements and aligns the text to vertical center of vid's position */
+    .vid-desc {
+        display: flex;
+        flex-direction: column;
+        gap: 8%;
+        justify-content: center;
+    }
+    /* modifies default padding for text elements */
+    .vid-desc h4, h5 {
+        padding: 0;
+        margin: 0;
+    }
+    /* sizing the different headers */
+    .vid-desc h4 {
+        font-size: 3vw;
+    }
+    .vid-desc h5 {
+        font-size: 1.5vw;
+    }
+    .video {
+        /* adds a border around the video and desc */
+        /* border: 5px solid grey; */
+        /* aspect ratio tag is in the iframe itself, width will scale up the size of the vid container */
+        width: 40vw;
+        border-radius: 20px;
+    }
+    /* the button to toggle descriptions will not show on desktop (at 700px plus) */
+    .expand-btn {
+        display: none;
+    }
+    .about-vid {
+        margin: 2% 14%;
+        text-align: center;
+        /* will ensure on desktop desc automatically displays */
+        display: block;
+    }
+</style>
+
+
+<!-- STYLING FOR MOBILE -->
+<style>
+    @media screen and (max-width: 700px) {
+        /* the navigation menu needs resizing from now on */
+        .menu button {
+            font-size: 130%;
+        }
+        .menu summary {
+            font-size: 130%;
+        }
+        .jumplist {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        /* Videos containers */
+        .featured-video {
+            margin: 0 4%;
+        }
+        .vid {
+            /* switching to display flex instead of grid to make column arangement simpler */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .video {
+            width: 80vw;
+            border-radius: 15px;
+            justify-content: center;
+        }
+        .vid-desc {
+            margin: 0 3%;
+        }
+        .vid-desc h4 {
+            font-size: 7.5vw;
+        }
+        .vid-desc h5 {
+            font-size: 3.5vw;
+        }
+        .about-vid {
+            /* hides the descriptions until button click toggles it */
+            display: none;
+        }
+        .expand-btn {
+            /* will show the expand desc button at mobile size */
+            display: flex;
+        }
+        /* centers the button to the page */
+        .expandbtn-wrapper {
+            display: flex;
+            justify-content: center;
+        }
+    }
+</style>
+
+<!-- Javascript for button desc toggle on mobile. This will expand every single vid desc -->
+ <script>
+    function toggleDescriptions() {
+        const descriptions = document.querySelectorAll('.about-vid');
+        descriptions.forEach(desc => {
+            const currentDisplay = window.getComputedStyle(desc).display;
+            desc.style.display = currentDisplay === 'none' ? 'block' : 'none';
+        });
+    }
+ </script>
+
+</html>

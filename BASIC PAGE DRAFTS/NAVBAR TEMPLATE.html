@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kianna Willmore's Portfolio - Page title</title>
+    <title>Kianna Willmore's Portfolio - Featured</title>
 
     <!-- Custom Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap" rel="stylesheet">
@@ -15,27 +15,34 @@
     <div class="navbar">
         <!-- This creates the dropdown menu using an unordered list, triggered by the <summary> element -->
         <details class="menu">
-            <summary>⊹ ✦ KW PORTFOLIO ✦ ⊹</summary>
+            <summary>﹒⋆ ✦ PORTFOLIO MENU ✦ ⋆﹒</summary>
             <ul class="submenu">
                 <li class="droptop"><button onclick="window.location.href='Featured.html'">Featured</button></li>
                 <li><button onclick="window.location.href='Videography.html'">Videography</button></li>
                 <li><button onclick="window.location.href='Photography.html'">Photography</button></li>
                 <li><button onclick="window.location.href='GraphicDesign.html'">Graphic Design</button></li>
-                <li><button onclick="window.location.href='Commissions.html'">Commissions</button></li>
-                <li><button onclick="window.location.href='Contact.html'">Contact</button></li>
+                <!-- li><button onclick="window.location.href='Commissions.html'">Commissions</button></li> -->
+                <li><button onclick="window.location.href='Contact.html'">Contact Me</button></li>
             </ul>
         </details>
     </div>
-    
-    <!-- PAGE CONTENT -->
+
+    <!-- PAGE CONTENTS -->
+    <div class="content-container">
+        
+    </div>
 </body>
+
 
 <!-- NAVBAR STYLING -->
 <style>
     .content {
-    background-color: grey;
-    /* fixes the navbar issue with spacing around its background */
-    margin: auto;
+        /* fixes the navbar issue with spacing around its background */
+        margin: auto;
+    }
+    /* Removes the scrollbar while keeping the scroll option */
+    .content::-webkit-scrollbar {
+        display: none;
     }
 
 /* --- NAVIGATION BAR STYLING --- */
@@ -54,17 +61,21 @@
 
     /* gets rid of the list dots in navbar */
     .menu, .submenu {
+        /* removes the list dots */
         list-style-type: none;
+        /* FIXES THE GAPPING ISSUE BETWEEN PAGE CONTENT AND MENU */
+        margin-bottom: 0;
+        /* FIXES EXTRA PADDING TO LEFT ISSUE DUE TO REMOVING LIST BULLETS */
+        padding-left: 0;
     }
 
     /* affects the styling of buttons in the menu only */
     .menu button {
         cursor: pointer;
         color: white;
-        font-size: 150%;
+        /* using percentage so mobile styling remains flexible size */
+        font-size: 200%;
         padding: 10px 0;
-        /* aligns drop down items to centered summary btn */
-        margin-left: -40px;
         /* styling inside the buttons */
         background-color: transparent;
         border: none;
@@ -73,8 +84,16 @@
         font-weight: 400;
         font-style: normal;
     }
+    /* targets the portfolio menu button itself (on hover changes colour) */
+    .menu summary:hover {
+        color: rgb(232, 175, 147); /* adds a subtle hover effect */
+    }
+    /* targets the buttons in the drop down list (on hover changes colour) */
+    .menu button:hover {
+        color: rgb(232, 175, 147); /* adds a subtle hover effect */
+    }
 
-    /* styles the "MENU" button (summary) */
+    /* styles the "PORTFOLIO MENU" button (summary) */
     .menu summary {
         background-color: transparent;
         list-style: none;
@@ -82,48 +101,33 @@
         cursor: pointer;
         color: white;
         /* matches the size of the summary btn to the dropdown buttons */
-        font-size: 151%;
+        font-size: 200%;
         font-family: Arial, Helvetica, sans-serif;
         /* adding space */
-        padding-top: 15px;
-        padding-bottom: 15px;
+        padding: 15px 0;
         /* setting the font */
         font-family: "Fredericka the Great", serif;
         font-weight: 400;
         font-style: normal;
     }
+    /* adds some extra padding to the bottom of the menu list so that the black is not cut off too short */
+    .menu li:last-child {
+        padding-bottom: 15px; /* adds space to the bottom of the last button in the dropdown */
+    }
 </style>
 
-<!-- PAGE CONTENT STYLING -->
+
+<!-- STYLING FOR MOBILE -->
 <style>
-    /* Removes the scrollbar while keeping the scroll option */
-    .content::-webkit-scrollbar {
-        display: none;
+    @media screen and (max-width: 700px) {
+        /* the navigation menu needs resizing from now on */
+        .menu button {
+            font-size: 130%;
+        }
+        .menu summary {
+            font-size: 130%;
+        }
     }
-
-    .content {
-        /* Will remove small extra padding around overlay gradient so that it fits to screen size */
-        margin: 0;
-        padding: 0;
-        z-index: 1; /* layers the page contents underneath the navbar, 1 is a layer back further than 0 */
-        color: white;
-        /* text-align: center; */
-
-        /* setting image bg */
-        /* background-image: url(Website/WarmPaperAltv1.jpg); */
-        /* background-size: cover; */
-        /* width: 100%; makes the overlay fit the entire screen width */
-        /* height: 100vh; makes the overlay fit the entire screen height */
-        /* background-repeat: no-repeat; */
-        /* animation: switchImages 0.8s infinite alternate; adds a simple animation to switch between the two background images */
-        /* animation-timing-function: ease-in-out; makes the animation smoother */
-    }
-
-    /* coding the animation for bg cycle */
-    /* @keyframes switchImages {
-        100% { background-image: url(Website/WarmPaperAltv1.jpg); }
-        100% { background-image: url(Website/WarmPaper2Altv1.jpg); }
-    } */
-
 </style>
+
 </html>

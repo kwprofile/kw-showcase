@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kianna Willmore's Portfolio - Videography</title>
+
+    <!-- Custom Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Solway&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="content">
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <!-- This creates the dropdown menu using an unordered list, triggered by the <summary> element -->
+        <details class="menu">
+            <summary>⊹ ✦ KW PORTFOLIO ✦ ⊹</summary>
+            <ul class="submenu">
+                <li class="droptop"><button onclick="window.location.href='Featured.html'">Featured</button></li>
+                <li><button onclick="window.location.href='Videography.html'">Videography</button></li>
+                <li><button onclick="window.location.href='Photography.html'">Photography</button></li>
+                <li><button onclick="window.location.href='GraphicDesign.html'">Graphic Design</button></li>
+                <li><button onclick="window.location.href='Commissions.html'">Commissions</button></li>
+                <li><button onclick="window.location.href='Contact.html'">Contact</button></li>
+            </ul>
+        </details>
+    </div>
+    
+    <!-- PAGE CONTENT -->
+    <div class="pageheader">
+        <h2>Videography</h2>
+        <p class="blurb1">Words about how I've worked on different video projects professionally and for fun</p>
+        <br>
+
+        <h3>Jump to section</h3>
+        <ul class="jumplist">
+            <li><a href="#ShortFilms">Short Films</a></li>
+            <li><a href="#Commercial">Commercial</a></li>
+            <li><a href="#MotionGraphics">Motion Graphics</a></li>
+            <li><a href="#Misc">Misc.</a></li>
+    </div>
+
+    <!-- line divider -->
+    <br>
+    <hr style="height: 3px; width: 12%; border: none; background-color: rgb(255, 255, 255);">
+    <br>
+    
+    <!-- Short Films Section -->
+    <div class="shortfilms">
+        <!-- id is used for the jump link -->
+        <h3 id="ShortFilms">Short Films</h3>
+
+        <div class="vidscontainer">
+            <div class="vid">
+                <!-- dividing the video into one section of the container, and the description in the other. The video frame floats left to allow for text desc to wrap around it -->
+                <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>BUDDY (2026)</h4>
+                    <h5>Contributing Roles: Video/Sound Editor, Colourist, Actor</h5>
+                    <h6>Programs I Worked With: Adobe Premiere Pro</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                    <p>Description: In Carleton University's "Film and Media Practice II" course, we got the opportunity to create short films within small production teams. My role within our group was primarily to bring together the director's (Tristan Deschamps') vision, tying together our production elements (Kat Farrell as the cinematographer, and Zixi Ning as the sound designer/composer) into a fully edited 20 minute film. I was also responsible for overseeing the colour grading and pacing for the film, with my teammates giving me creative input for each draft. This experience taught our team how to self-manage and execute a creative project with a professionally collaborative work ethic. It was an incredible pleasure to have worked with my group, as we had maintained a highly organized production schedule and consistent communication throughout the process. Our project started its scriptwriting and storyboarding phase in February of 2026, and completed production in early April of 2026.</p>
+                </div> 
+            </div>
+
+            <div class="vid">
+                <iframe class="video" src="https://www.youtube.com/embed/GFjyA9TOVKI?si=g-L8EeRDrsFio9Bg" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>Two's a Pittance (2025)</h4>
+                    <h5>Contributing Roles: Director, Cinematographer, Video/Sound Editor, Colourist, Sound Production, Scriptwriter, Locations Scout</h5>
+                    <h6>Programs I Worked With: DaVinci Resolve, Audacity</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                    <p>Description: During my first practical filmmaking course at Carleton University ("Film and Media Practice I"), I had to create an original short film to demonstrate my capabilities as a solo filmmaker. I was responsible for the full creative execution of this project, managing the production scheduling and casting for my crew. During this filmmaking experience, I learned the importance of pre-planning the staging and composition of all my shots, allowing for a smoother work ethic during filming days. Making this project was very enjoyable, with my friends volunteering as actors and making days on set highly fun (with some inside jokes even making it into the film). Two's a Pittance started its scriptwritting stage in September of 2025, and completed production in December of 2025.</p>
+                </div>
+            </div>
+
+            <div class="vid">
+                <iframe class="video" src="https://www.youtube.com/embed/UfnAW_Wa9F4?si=anEDwDLvIX0k3lG1" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>Open Worlds (2022)</h4>
+                    <h5>Contributing Roles: Director, Scriptwriter, Cinematographer, Video/Sound Editor, Colourist, Sound Production, Animator</h5>
+                    <h6>Programs I Worked With: Adobe Premiere Pro, Krita</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                    <p>Description: In my final year of high school, I took a media production class where I had to create an original short film. This film was an important one, serving as many stepping stones in my early filmmaking journey. I even personally challenged myself to try superimposing a 2D animated character into live-action footage (and successfully learning how to chroma key my animated character). This was my first short film above 3 minutes, which I was very proud of at the time. I love creating mixed-media art very much, and aim to do more things like this for personal projects in the future.</p>
+                </div>
+            </div>
+
+            <!-- <div class="vid">
+                <iframe class="video" src="https://www.youtube.com/embed/FykjvBPTksM?si=8WjELnBZZ6t6GDqz" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>Title (YYYY)</h4>
+                    <h5>Contributing Roles: Role, Role, Role</h5>
+                    <h6>Programs I Worked With: Program, Program</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button>
+                    <p>Description: blurb about the first video and my roles</p>
+                </div>
+            </div> -->
+        </div>
+    </div>
+
+    <div class="commercial">
+        <h3 id="Commercial">Commercial Videos</h3>
+        <div class="vidscontainer">
+            <div class="vid">
+                <iframe class="video" src="https://www.youtube.com/embed/-6gdR7OVw_E?si=iX66ObyBbWJhBZSX" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>Inspect This Car - Lighthouse Films Capstone Project (2024)</h4>
+                    <h5>Contributing Roles: Team Second, Creative Consultant, Client Communications, Managing Project Deliverables</h5>
+                    <h6>Programs I Worked With: Microsoft Suite and Basecamp</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                    <p>Description: During my final term at Algonquin College's Interactive Media Design program, I collaborated with a film production team (6 members) for a final capstone project. I was elected as a Team Second, working alongside my Team Lead (Karlin Villasis) to manage the project's deliverables, creative direction, scope, and professional client-to-team communication. Our goal was to help promote Ali Yaqub's independent business by creating a well-polished commercial video (Edited by James Lazaro), as well as a social media marketing strategy for various platforms. Our project proved successful, with our client satisfied with the final outcome. This project spanned across three intensive months, from May 2024 to August 2024.</p>
+                </div>
+            </div>
+
+            <div class="vid">
+                <iframe class="video" src="https://www.youtube.com/embed/QpJco8KUfXE?si=SAVmzBHC3IYbPCKD" allowfullscreen frameborder="0"></iframe>
+                <div class="vid-desc">
+                    <h4>Algonquin College Music Club Interview (2024)</h4>
+                    <h5>Contributing Roles: Director, Video/Sound Editor, Colourist, Sound Production, Cinematographer</h5>
+                    <h6>Programs I Worked With: Adobe Premiere Pro</h6>
+                    <button class="expand-btn" onclick="toggleDescriptions()">Expand Video Descriptions</button> 
+                    <p>Description: During my Video Production class at Algonquin College's Interactive Media Design program, I had to create and edit an interview-style video. I chose to interview the execs of Algonquin's music club to help promote</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="motiongraphics">
+        <h3 id="MotionGraphics">Motion Graphics</h3>
+        <p class="TBA">Section coming soon!</p>
+    </div>
+
+    <div class="misc">
+        <h3 id="Misc">Miscellaneous</h3>
+        <p class="TBA">Section coming soon!</p>
+    </div>
+</body>
+
+
+
+<!-- NAVBAR STYLING -->
+<style>
+    .content {
+    background-color: grey;
+    /* fixes the navbar issue with spacing around its background */
+    margin: auto;
+    }
+
+/* --- NAVIGATION BAR STYLING --- */
+    .menu {
+        text-align: center;
+        background-color: black;
+        /* THE LINES OF CODE BELOW WILL HELP LAYER NAVBAR OVER CONTENT */
+        position: relative;
+        z-index: 0; /* 0 = front layer */
+    }
+
+    /* fixes the spacing between the summary btn and the first dropdown item */
+    .droptop {
+        margin-top: -25px;
+    }
+
+    /* gets rid of the list dots in navbar */
+    .menu, .submenu {
+        list-style-type: none;
+    }
+
+    /* affects the styling of buttons in the menu only */
+    .menu button {
+        cursor: pointer;
+        color: white;
+        font-size: 150%;
+        padding: 10px 0;
+        /* aligns drop down items to centered summary btn */
+        margin-left: -40px;
+        /* styling inside the buttons */
+        background-color: transparent;
+        border: none;
+        /* setting the font */
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    /* styles the "MENU" button (summary) */
+    .menu summary {
+        background-color: transparent;
+        list-style: none;
+        border: none;
+        cursor: pointer;
+        color: white;
+        /* matches the size of the summary btn to the dropdown buttons */
+        font-size: 151%;
+        font-family: Arial, Helvetica, sans-serif;
+        /* adding space */
+        padding-top: 15px;
+        padding-bottom: 15px;
+        /* setting the font */
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+</style>
+
+<!-- PAGE CONTENT STYLING -->
+<style>
+    /* For the jump links animations */
+    html {
+        scroll-behavior: smooth; /* adds a smooth scrolling effect when jump links are clicked */
+    }
+
+    /* Removes the scrollbar while keeping the scroll option */
+    .content::-webkit-scrollbar {
+        display: none;
+    }
+
+    .content {
+        /* Will remove small extra padding around overlay gradient so that it fits to screen size */
+        margin: 0;
+        padding: 0;
+        z-index: 1; /* layers the page contents underneath the navbar, 1 is a layer back further than 0 */
+        color: white;
+        /* text-align: center; */
+
+        /* setting image bg */
+        /* background-image: url(Website/WarmPaperAltv1.jpg);
+        background-size: cover; */
+        /* width: 100%; makes the overlay fit the entire screen width */
+        /* height: 100vh; makes the overlay fit the entire screen height */
+        /* background-repeat: no-repeat; */
+        /* animation: switchImages 0.8s infinite alternate; adds a simple animation to switch between the two background images */
+        /* animation-timing-function: ease-in-out; makes the animation smoother */
+    }
+
+    /* coding the animation for bg cycle */
+    /* @keyframes switchImages {
+        100% { background-image: url(Website/WarmPaperAltv1.jpg); }
+        100% { background-image: url(Website/WarmPaper2Altv1.jpg); }
+    } */
+
+    /* --- HEADER STYLING (JUMPLIST) --- */
+    h2, h3 {
+        font-family: "Fredericka the Great", serif;
+        font-weight: 400;
+        font-style: normal;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 6vw;
+        margin-bottom: 0; /* removes space between h2 and blurb1 */
+    }
+
+    .blurb1 {
+        text-align: center;
+        font-size: 1.5vw;
+    }
+
+    h3 {
+        font-size: 4vw;
+    }
+
+    .jumplist {
+        /* removes list bullets */
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    .jumplist li {
+        /* aligns the list items in horizontal fashion (inline) */
+        display: inline-block;
+        margin: 0 3%;
+        font-size: 200%;
+        text-transform: uppercase;
+    }
+
+    /* styling the jump links */
+    .jumplist li a {
+        text-decoration: none; /* removes the underline from jump links */
+        color: inherit; /* makes the jump link text the same colour as the rest of the page text */
+
+    }
+
+    .jumplist li a:hover {
+        color: rgb(78, 29, 5); /* adds a subtle hover effect to the jump links */
+    }
+
+    hr {
+        margin: 50px auto; /* adds space above and below the line, and centers it horizontally */
+    }
+
+    /* --- VIDEOS AND DESCRIPTIONS STYLING --- */
+    .vidscontainer {
+        padding: 0 12%; /* adds padding to the sides of the container */
+        /* creates seperate rows for the vids, seperating each .vid container from each other (IMPORTANT PROPERTY DO NOT REMOVE) */
+        display: flex;
+        flex-direction: column;
+        gap: 120px; /* adds space between each video section */
+    }
+
+    .video {
+        /* adding margin space between the desc and the video, without messing up float alignment */
+        margin-right: 4%;
+        margin-bottom: 1%;
+        /* video and height ratio (1920x1080p) divided by how many x you want to scale down by (1920 and 1080p divided by 3.5) */
+        height: 308px;
+        width: 548px;
+        border: 2px solid white;
+        /* VERY IMPORTANT: FLOAT STYLE PROPERTY ON VIDEOS (IFRAME) ALLOWS FOR TEXT DESC ON RIGHT TO WRAP AROUND */
+        clear:left; 
+        float: left;
+    }
+
+    /* The titles and paragraphs use % instead of vw to allow for more accurate resizing */
+    h4 {
+        margin: 0;
+        font-size: 250%;
+    }
+
+    h5 {
+        margin: 1.5% 0;
+        font-size: 145%;
+    }
+
+    h6 {
+        font-size: 145%;
+        margin: 1.5% 0;
+    }
+
+    .vid-desc p {
+        font-size: 123%;
+        font-family: "Solway", serif;
+        /* text-align: justify; */
+        line-height: 1.5; /* adds space between lines of text for better readability */
+        display: block; /* ensures the description text is displayed by default for desktop, will still hide it for mobile. WARNING: IF THE DESC IS TOGGLED OFF VIA BUTTON AND THE WEBSITE IS RE-SCALED ON DESKTOP VERSION VIA INSPECT ELEMENT, THE DESC WILL BE COMPLETELY GONE */
+    }
+
+    /* This expand description button will only apply for mobile sizes, therefore it's hidden at a screen size of 1250px or more. */
+    .expand-btn {
+        display: none;
+    }
+
+
+    /* This will be removed when stuff is added */
+    .TBA {
+        text-align: center;
+        font-size: 1.5vw;
+    }
+</style>
+
+<!-- STYLING THE RESIZING -->
+ <style>
+    /* at 1250px screen size and under, these changes will be applied */
+    @media screen and (max-width: 1250px) {
+        h2 {
+            font-size: 9vw;
+            margin-top: 5%;
+        }
+
+        .blurb1 {
+            font-size: 3vw;
+            /* fixes some gapping issues between different elements around blurb1 */
+            margin-bottom: 0;
+            margin-top: 5%;
+            padding: 0 7%;
+        }
+
+        h3 {
+            font-size: 9vw;
+            margin-top: 5%;
+        }
+
+        .pageheader h3 {
+            margin-bottom: 5%;
+        }
+
+        .jumplist li {
+            /* aligns the list items in horizontal fashion (inline) */
+            margin: 0 3%;
+            font-size: 200%;
+            text-transform: uppercase;
+        }
+
+        /* Styling the videos and descriptions */
+        .vidscontainer {
+            padding: 0 12%; /* adds padding to the sides of the container */
+            /* creates seperate rows for the vids, seperating each .vid container from each other (IMPORTANT PROPERTY DO NOT REMOVE) */
+            display: flex;
+            flex-direction: column; /* changes to flex direction column so that vid descs are under video, not wrapping around */
+            gap: 120px; /* adds space between each video section */
+        }
+
+        .video {
+            /* adding margin space between the desc and the video, without messing up float alignment */
+            margin-right: 4%;
+            margin-bottom: 1%;
+            /* video and height ratio (1920x1080p) divided by how many x you want to scale down by (1920 and 1080p divided by 20 = 96%) */
+            height: 54%;
+            width: 96%;
+            border: 2px solid white;
+            /* removing the float style for mobile in favour of column layout */
+            clear: none; 
+            float: none;
+        }
+
+        /* The titles and paragraphs use % instead of vw to allow for more accurate resizing */
+        h4 {
+            margin: 0;
+            font-size: 7vw;
+        }
+
+        h5, h6 {
+            margin: 2% 0;
+            font-size: 150%;
+        }
+
+        .vid-desc h4, h5, h6, p {
+            text-align: center;
+            margin: 5% 0;
+        }
+
+        .shortfilms h3 {
+            margin-top: 0;
+        }
+
+        .vid-desc p {
+            font-size: 120%;
+            display: none; /* hides the description text for mobile, to be toggled by the expand description button */
+            /* text-align: justify; */
+            line-height: 1.5; /* adds space between lines of text for better readability */
+        }
+
+        .expand-btn {
+            display: block;
+            margin: 7% auto; /* auto centers the button horizontally */
+            margin-bottom: 0;
+            padding: 3% 6%;
+            font-size: 3vw;
+            border-radius: 20px;
+            border: 2px solid white;
+            background-color: darkgrey;
+            color: white;
+            font-weight: bold;
+        }
+
+        .expand-btn:active {
+            background-color: rgb(78, 29, 5);
+        }
+
+        /* This will be removed when stuff is added */
+        .TBA {
+            text-align: center;
+            font-size: 200%;
+            margin-top: -30px;
+        }
+    }
+ </style>
+
+<!-- javascript for mobile description toggle -->
+ <script>
+    function toggleDescriptions() {
+        const descriptions = document.querySelectorAll('.vid-desc p');
+        descriptions.forEach(desc => {
+            const currentDisplay = window.getComputedStyle(desc).display;
+            desc.style.display = currentDisplay === 'none' ? 'block' : 'none';
+        });
+    }
+ </script>
+</html>
